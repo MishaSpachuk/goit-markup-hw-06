@@ -30,7 +30,7 @@
                     </li>
             </ul>
         </nav>
-        <address class="header-addres">
+        <address class="header-address">
                 <ul class="header-social-list">
                     <li class="header-social-list-item">
                         <a class="nav-list-social-a" href="info@devstudio.com">info@devstudio.com</a>
@@ -40,10 +40,81 @@
                     </li>
                 </ul> 
             </address>
+            <button class="burger" type="button" data-menu-open>
+                <svg class="burger-icon" width="24" height="24">
+                    <use href="./images/symbol-defs.svg#icon-Group"></use>
+                </svg>
+            </button>
+        </div>
+
+        <!-- mobile-menu -->
+        
+        <div class="mobile-menu" data-menu>
+            <div class="container menu-container">
+                <button class="mobile-menu-close" data-menu-close>
+                    <svg class="" width="8" height="8">
+                        <use href="./images/symbol-defs.svg#icon-close"></use>
+                    </svg>
+                </button>
+                <nav class="mobile-menu-nav">
+                    <ul class="mobile-nav">
+                        <li class="mobile-menu-li">
+                            <a href="./index.html" class="mobile-menu-href color-studio">Studio</a>
+                        </li>
+                        <li class="mobile-menu-li">
+                            <a href="" class="mobile-menu-href">Portfolio</a>
+                        </li>
+                        <li class="mobile-menu-li">
+                            <a href="" class="mobile-menu-href">Contacts</a>
+                        </li>
+                    </ul>
+                </nav>
+                <address class="">
+                    <ul class="">
+                        <li class="mobile-tel-link">
+                            <a href="tel:+110001111111" class="color-tel">+11 (000) 111-11-11</a>
+                        </li>
+                        <li class="mobile-tel-link">
+                            <a href="mailto:info@devstudio.com">info@devstudio.com</a>
+                        </li>
+                    </ul>
+                </address>
+                <ul class="mobile-icons">
+                    <li class="mobile-icons-li">
+                        <a href="https://www.instagram.com" class="mobile-ashka">
+                            <svg class="mobile-icons-inst" width="24" height="24">
+                                <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-icons-li">
+                        <a href="https://www.twitter.com" class="mobile-ashka">
+                            <svg class="mobile-icons-inst" width="24" height="24">
+                                <use href="./images/symbol-defs.svg#icon-twiter"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-icons-li">
+                        <a href="https://www.facebook.com" class="mobile-ashka">
+                            <svg class="mobile-icons-inst" width="24" height="24">
+                                <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-icons-li">
+                        <a href="https://www.linkedin.com" class="mobile-ashka">
+                            <svg class="mobile-icons-inst" width="24" height="24">
+                                <use href="./images/symbol-defs.svg#icon-linkedin"></use>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
         </div>
     </header>
     <main>
         <!--section1 -->
+
     <section class="business">
         <div class="container">
         <h1 class="business-text">Effective Solutions for Your Business</h1>
@@ -56,7 +127,7 @@
     <section class="points">
         <div class="container">
             <ul class="ulkatwosection">
-                <Li class="points-li">
+                <li class="points-li">
                     <div class="icons">
                         <svg class="antena" width="64" height="64">
                             <use href="./images/symbol-defs.svg#icon-antena"></use>
@@ -67,7 +138,7 @@
                         Our goal is to identify the business
                     problem to walk away with the perfect and creative solution.
                     </p>
-                </Li>
+                </li>
                 <li class="points-li">
                     <div class="icons">
                         <svg class="clock" width="64" height="64">
@@ -79,7 +150,7 @@
                         Bring the key message to the brand's audience for the best price within the shortest possible time.
                     </p>
                 </li>
-                <Li class="points-li">
+                <li class="points-li">
                     <div class="icons">
                         <svg class="diagram" width="64" height="64">
                             <use href="./images/symbol-defs.svg#icon-diagram"></use>
@@ -89,7 +160,7 @@
                     <p class="points-one-text">
                         Research and confirm brands with the strongest digital growth opportunities and minimize risk.
                     </p>
-                </Li>
+                </li>
                 <li class="points-li">
                     <div class="icons">
                         <svg class="astronaut" width="64" height="64">
@@ -108,39 +179,39 @@
     <!-- section3 -->
 
     <section class="section-team">
-        <div class="container">
+        <div class="container container-team">
         <h2 class="card">Our Team</h2>
             <ul class="card-foto">
                 <li class="card-li">
-                    <img src="./images/mark.jpg" alt="Mark Guerrero" width="264">
+                    <img srcset="./images/img1-min.jpg 1x, ./images/img@2x-1min.jpg" src="./images/mark.jpg" alt="Mark Guerrero" width="264">
                     <div class="card-hero-position"> 
                     <h3 class="card-hero">Mark Guerrero</h3>
                     <p class="card-hero-text">Product Designer</p>
                     <ul class="our-team-icons">
                         <li class="team-icons">
                             <a href="https:/www.instagram.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-instagram"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.twitter.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-twiter"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.facebook.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-facebook"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.linkedin.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-linkedin"></use>
                                 </svg>
                             </a>
@@ -149,35 +220,35 @@
                     </div>
                 </li>
                 <li class="card-li">
-                    <img src="./images/tom.jpg" alt="Tom Ford" width="264">
+                    <img srcset="./images/img2-min.jpg 1x, ./images/img@2x-2min.jpg " src="./images/tom.jpg" alt="Tom Ford" width="264">
                     <div class="card-hero-position"> 
                     <h3 class="card-hero">Tom Ford</h3>
                     <p class="card-hero-text">Frontend Developer</p>
                     <ul class="our-team-icons">
                         <li class="team-icons">
                             <a href="https:/www.instagram.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-instagram"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.twitter.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-twiter"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.facebook.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-facebook"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.linkedin.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-linkedin"></use>
                                 </svg>
                             </a>
@@ -186,35 +257,35 @@
                     </div>
                 </li>
                 <li class="card-li">
-                    <img src="./images/camila.jpg" alt="Camila Garcia" width="264">
+                    <img srcset="./images/img3-min.jpg 1x, ./images/img@2x-3min.jpg" src="./images/camila.jpg" alt="Camila Garcia" width="264">
                     <div class="card-hero-position">
                     <h3 class="card-hero">Camila Garcia</h3>
                     <p class="card-hero-text">Marketing</p>
                     <ul class="our-team-icons">
                         <li class="team-icons">
                             <a href="https:/www.instagram.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-instagram"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.twitter.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-twiter"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.facebook.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-facebook"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.linkedin.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-linkedin"></use>
                                 </svg>
                             </a>
@@ -223,35 +294,35 @@
                     </div>
                 </li>
                 <li class="card-li">
-                    <img src="./images/daniel.jpg" alt="Daniel Wilson" width="264">
+                    <img srcset="./images/img4-min.jpg 1x, ./images/img@2x-4min.jpg" src="./images/daniel.jpg" alt="Daniel Wilson" width="264">
                     <div class="card-hero-position">
                     <h3 class="card-hero">Daniel Wilson</h3>
                     <p class="card-hero-text">UI Designer</p>
                     <ul class="our-team-icons">
                         <li class="team-icons">
                             <a href="https:/www.instagram.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-instagram"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.twitter.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-twiter"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.facebook.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-facebook"></use>
                                 </svg>
                             </a>
                         </li>
                         <li class="team-icons">
                             <a href="https:/www.linkedin.com" class="ashka-icons">
-                                <svg class="inst-twit-fac-lin" widht="16" height="16">
+                                <svg class="inst-twit-fac-lin" width="16" height="16">
                                     <use href="./images/symbol-defs.svg#icon-linkedin"></use>
                                 </svg>
                             </a>
@@ -331,28 +402,28 @@
                 <ul class="our-team-icons-footer">
                     <li class="team-icons-footer">
                         <a href="https://www.instagram.com" class="footer-href">
-                            <svg class="team-icons-href" widht="24" height="24">
+                            <svg class="team-icons-href" width="24" height="24">
                                 <use href="./images/symbol-defs.svg#icon-instagram"></use>
                             </svg>
                         </a>
                     </li>
                     <li class="team-icons-footer">
                         <a href="https://www.twitter.com" class="footer-href">
-                            <svg class="team-icons-href" widht="24" height="24">
+                            <svg class="team-icons-href" width="24" height="24">
                                 <use href="./images/symbol-defs.svg#icon-twiter"></use>
                             </svg>
                         </a>
                     </li>
                     <li class="team-icons-footer">
                         <a href="https://www.facebook.com" class="footer-href">
-                            <svg class="team-icons-href" widht="24" height="24">
+                            <svg class="team-icons-href" width="24" height="24">
                                 <use href="./images/symbol-defs.svg#icon-facebook"></use>
                             </svg>
                         </a>
                     </li>
                     <li class="team-icons-footer">
                         <a href="https://www.linkedin.com" class="footer-href">
-                            <svg class="team-icons-href" widht="24" height="24">
+                            <svg class="team-icons-href" width="24" height="24">
                                 <use href="./images/symbol-defs.svg#icon-linkedin"></use>
                             </svg>
                         </a>
@@ -366,7 +437,7 @@
                         <input class="footer-input" name="email" type="email" placeholder="E-mail"/>
                     </label>
                     <button class="footer-button" type="submit">
-                        subscribe
+                        Subscribe
                         <svg class="footer-svg" width="24" height="24">
                             <use href="./images/symbol-defs.svg#icon-Frame-3"></use>
                         </svg>
@@ -399,7 +470,7 @@
                     <div class="form-div">
                         <label class="form-div-label" for="user-phone">Phone</label>
                         <div class="label-div">
-                            <input class="form-input" id="user-phone" name="user-name" type="tel">
+                            <input class="form-input" id="user-phone" name="user-phone" type="tel">
                             <svg class="form-icon" width="18" height="24">
                                 <use href="./images/symbol-defs.svg#icon-phone"></use>
                             </svg>
@@ -408,7 +479,7 @@
                     <div class="form-div">
                         <label class="form-div-label" for="user-email">Email</label>
                         <div class="label-div">
-                            <input class="form-input" id="user-email" name="user-name" type="email">
+                            <input class="form-input" id="user-email" name="user-email" type="email">
                             <svg class="form-icon" width="18" height="24">
                                 <use href="./images/symbol-defs.svg#icon-email"></use>
                             </svg>
@@ -423,20 +494,20 @@
                         <label class="label-checkbox" for="user-privacy">
                             <span class="span-checkbox">
                                 <svg class="form-icon-vector" width="10" height="8">
-                                    <use href="./images/icons.svg#icon-vector"></use>
+                                    <use href="./images/symbol-defs.svg#icon-Vector"></use>
                                 </svg>
                             </span>
                             I accept the terms and conditions of the
                             <a class="highlight" href="">Privacy Policy</a>
                         </label>
                     </div>
-                    <button class="button" type="button">Send</button>
-                    </form>
-                    </div>
-                    </div>
+                    <button class="button" type="submit">Send</button>
+                    <!-- <button class="button" type="button">Send</button> -->
                 </form>
             </div>
         </div>
             <script src="./js/modal.js"></script> 
+            <script src="./js/menu.js"></script>
+
 </body>
 </html>
